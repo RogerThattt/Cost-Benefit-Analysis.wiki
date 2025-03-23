@@ -73,3 +73,11 @@ Batch   Processing | 4 PB | 80% | Standard data lakes, historical   data
 </body>
 
 </html>
+
+
+💰 Cost Model - Using DBU Pricing Assumptions
+DBU Rate: $0.15 per DBU (industry benchmark)
+
+Real-time (Streaming) Load: 100 DBUs per 10 TB of data/hour
+
+Batch Load: 200 DBUs per 100 TB of data/hour
